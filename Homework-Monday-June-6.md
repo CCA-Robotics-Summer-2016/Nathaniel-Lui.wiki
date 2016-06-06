@@ -14,3 +14,5 @@ LINK TO SCRIPT -- http://teachmetomake.com/wordpress/hc-sr04-ultrasonic-rangefin
 https://www.facebook.com/photo.php?fbid=10154996707262575&set=p.10154996707262575&type=3&theater
 
 Infrared Sensor -- https://learn.adafruit.com/ir-sensor
+
+Proximity Motion Sensor -- https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/
