@@ -1,4 +1,6 @@
-Uploading script from Abrar and Michael -- error "  distance = measureDistance();  " 
+Uploading script from Abrar and Michael 
+
+ERROR "  distance = measureDistance();  " 
 
 figuring solution -- 
 
