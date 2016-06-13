@@ -4,9 +4,9 @@ ERROR "  distance = measureDistance();  "
 
 figuring solution -- 
 
-Breadboard connections to sensors validated. 
+Breadboard connections to Ultrasonic-sensor validated. 
 
-Ultrasonic sensor test image uploaded -- serial monitor validates distance sensing ability.  
+Ultrasonic-sensor test image uploaded -- serial monitor validates distance sensing ability.  
 
 
  
