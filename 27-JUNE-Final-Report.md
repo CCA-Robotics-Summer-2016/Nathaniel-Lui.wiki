@@ -4,6 +4,7 @@ BroBot 5000 is the product of Summer session 2016 at CCA.  The autonomatron is c
 
 Initially I worked with the H-Bridge subsequent configuration examples that the class investigated throughout the course.  I found difficulty getting the H-bridge and Arduino to accurately control the servo/DC motor configuration.  An attempt at a complete rebuild and temporary arduino shield configuration resulted in a removal of the pan servo for the sake of simplifying US sweeping. I found that my robot had difficulty "sensing" its position and often circled in a loop in its spacial rectification process.  
 
+
 Trouble shooting measures included: 
 Complete tear down and rewiring of wires, H-bridge chip, Arduino, breadboard, power source, and DC motors.
 Loading simplified Arduino ultrasonic (US) sensor program and running serial port monitor to determine functionality.
